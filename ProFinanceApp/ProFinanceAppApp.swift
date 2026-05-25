@@ -11,7 +11,7 @@ import SwiftUI
 struct ProFinanceAppApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            AppStartingPoint()
         }
     }
 }
